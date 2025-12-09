@@ -1,0 +1,9 @@
+flask
+flask-cors
+requests
+pydantic
+fhir.resources
+pyjwt
+pypdf2
+python-docx
+gunicorn
